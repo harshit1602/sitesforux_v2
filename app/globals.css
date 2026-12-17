@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --background: #141414;
+  --foreground: #171717;
+  --main: #4A90A4;
+  --light: #FAFAF8;
+  --bgdark: #000000;
+  --textprimary: #252525;
+  --graytext: #444441;
+  --grayborder: #D3D1C7;
+  --tag1: #E0F5F0;
+  --tag1text: #0D5C50;
+  --tag2: #EDE9FE;
+  --tag2text: #4C1D95;
+  --tag3: #FFF3CD;
+  --tag3text: #7D5A00;
+  --cardsurface: #141414;
+  --websitecard: #2c2c2a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --font-geist: var(--font-geist);
+  --font-bagel: var(--font-bagel);
+  --color-main: var(--main);
+  --color-light: var(--light);
+  --color-bg-dark: var(--bgdark);
+  --color-textprimary: var(--textprimary);
+  --color-graytext: var(--graytext);
+  --color-grayborder: var(--grayborder);
+  --color-tag1: var(--tag1);
+  --color-tag1-text: var(--tag1text);
+  --color-tag2: var(--tag2);
+  --color-tag2-text: var(--tag2text);
+  --color-tag3: var(--tag3);
+  --color-tag3-text: var(--tag3text);
+  --color-card-surface: var(--cardsurface);
+  --color-websitecard: var(--websitecard);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@keyframes marqueeLeft {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-33.333%);
+  }
+}
+
+@keyframes marqueeRight {
+  0% {
+    transform: translateX(-33.333%);
+  }
+
+  100% {
+    transform: translateX(0%);
+  }
+}
